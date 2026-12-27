@@ -1,0 +1,28 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ams-personal"
+version = "0.1.0"
+description = "Crane telemetry and Ouster LiDAR analysis tools"
+requires-python = ">=3.10"
+dependencies = [
+    "kiss-icp>=1.3,<2",
+    "matplotlib>=3.8,<4",
+    "numpy>=1.24,<3",
+    "open3d>=0.18,<0.21",
+    "ouster-sdk>=0.16,<0.17",
+    "pandas>=2,<4",
+]
+
+[project.scripts]
+crane-decode = "ams_personal.crane.decoder:main"
+crane-analyze = "ams_personal.crane.analyzer:main"
+lidar-decode = "ams_personal.sensors.lidar.decoder:main"
+lidar-inspect = "ams_personal.sensors.lidar.inspector:main"
+lidar-view = "ams_personal.sensors.lidar.point_cloud:main"
+lidar-map = "ams_personal.sensors.lidar.mapping:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
