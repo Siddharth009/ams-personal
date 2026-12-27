@@ -4,7 +4,7 @@ import unittest
 
 import numpy as np
 
-from ams_personal.sensors.lidar.mapping import KissIcpMapper
+from sensors.lidar.mapping import KissIcpMapper
 
 
 class KissIcpMapperTests(unittest.TestCase):

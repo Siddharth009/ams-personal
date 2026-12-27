@@ -12,14 +12,15 @@ from kiss_icp.config import load_config
 from kiss_icp.kiss_icp import KissICP
 from ouster.sdk import core
 
-from ams_personal.constants import DATA_DIR, LIDAR, OUTPUT_DIR
-from ams_personal.sensors.lidar.metadata import SensorMetadataLoader
-from ams_personal.sensors.lidar.packet_io import (
+from constants import DATA_DIR, LIDAR, OUTPUT_DIR
+
+from .metadata import SensorMetadataLoader
+from .packet_io import (
     LidarPacketFactory,
     WrappedPacketReader,
 )
-from ams_personal.sensors.lidar.point_cloud import PlyPointCloudWriter
-from ams_personal.sensors.lidar.svg_plot import SvgMapPlotter
+from .point_cloud import PlyPointCloudWriter
+from .svg_plot import SvgMapPlotter
 
 
 class KissIcpMapper:

@@ -8,7 +8,7 @@ from pathlib import Path
 import matplotlib.pyplot as plt
 import pandas as pd
 
-from ams_personal.constants import CRANE
+from constants import CRANE
 
 
 class CraneAnalyzer:

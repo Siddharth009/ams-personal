@@ -9,7 +9,7 @@ from typing import Iterator
 
 from ouster.sdk import core
 
-from ams_personal.constants import LIDAR
+from constants import LIDAR
 
 
 @dataclass(frozen=True)

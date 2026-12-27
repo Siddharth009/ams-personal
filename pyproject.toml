@@ -17,12 +17,15 @@ dependencies = [
 ]
 
 [project.scripts]
-crane-decode = "ams_personal.crane.decoder:main"
-crane-analyze = "ams_personal.crane.analyzer:main"
-lidar-decode = "ams_personal.sensors.lidar.decoder:main"
-lidar-inspect = "ams_personal.sensors.lidar.inspector:main"
-lidar-view = "ams_personal.sensors.lidar.point_cloud:main"
-lidar-map = "ams_personal.sensors.lidar.mapping:main"
+crane-decode = "crane.decoder:main"
+crane-analyze = "crane.analyzer:main"
+lidar-decode = "sensors.lidar.decoder:main"
+lidar-inspect = "sensors.lidar.inspector:main"
+lidar-view = "sensors.lidar.point_cloud:main"
+lidar-map = "sensors.lidar.mapping:main"
+
+[tool.setuptools]
+py-modules = ["constants"]
 
 [tool.setuptools.packages.find]
 where = ["src"]

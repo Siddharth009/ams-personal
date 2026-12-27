@@ -8,7 +8,7 @@ from pathlib import Path
 import numpy as np
 import open3d as o3d
 
-from ams_personal.constants import LIDAR
+from constants import LIDAR
 
 
 class PlyPointCloudWriter:

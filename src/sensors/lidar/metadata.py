@@ -8,7 +8,7 @@ from pathlib import Path
 
 from ouster.sdk import core
 
-from ams_personal.constants import LIDAR
+from constants import LIDAR
 
 
 class SensorMetadataLoader:

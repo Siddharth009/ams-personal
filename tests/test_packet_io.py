@@ -5,8 +5,8 @@ import tempfile
 import unittest
 from pathlib import Path
 
-from ams_personal.constants import LIDAR
-from ams_personal.sensors.lidar.packet_io import WrappedPacketReader
+from constants import LIDAR
+from sensors.lidar.packet_io import WrappedPacketReader
 
 
 class WrappedPacketReaderTests(unittest.TestCase):

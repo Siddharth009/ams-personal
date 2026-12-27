@@ -10,7 +10,7 @@ files belong under `outputs/`.
 ## Layout
 
 ```text
-src/ams_personal/
+src/
   constants.py                 Shared paths, fixed values, and assumptions
   crane/
     decoder.py                 Crane packet decoder and CSV writer
@@ -65,13 +65,12 @@ with macOS `sips`; that PNG conversion requires `sips` to be installed.
 
 ## Architecture and change rules
 
-- Keep command-line parsing in each module's `main()`. Put reusable code in
-  `src/ams_personal/`, not in shell launchers.
+- Keep command-line parsing in each module's `main()`. Put reusable code in `src/`, not in shell launchers.
 - Put stateful workflows in small classes (for example `CraneDecoder`,
   `LidarDecoder`, `PointCloudViewer`, and `KissIcpMapper`). Keep shared packet,
   metadata, and point-cloud operations in their domain modules rather than
   duplicating them between commands.
-- Define fixed values and assumptions in `ams_personal.constants`. Do not
+- Define fixed values and assumptions in `constants.py`. Do not
   reintroduce duplicate sensor IDs, packet sizes, units, output paths, map
   defaults, or visualization defaults in workflow modules.
 - Preserve raw files under `data/`. Write generated reports, CSVs, PLYs, and

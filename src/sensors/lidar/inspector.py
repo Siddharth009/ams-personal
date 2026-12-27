@@ -9,9 +9,10 @@ from collections import Counter
 
 from ouster.sdk import core
 
-from ams_personal.constants import DATA_DIR, LIDAR
-from ams_personal.sensors.lidar.metadata import SensorMetadataLoader
-from ams_personal.sensors.lidar.packet_io import (
+from constants import DATA_DIR, LIDAR
+
+from .metadata import SensorMetadataLoader
+from .packet_io import (
     LidarPacketFactory,
     WrappedPacket,
     WrappedPacketReader,

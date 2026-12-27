@@ -10,13 +10,14 @@ from collections import Counter
 import numpy as np
 from ouster.sdk import core
 
-from ams_personal.constants import DATA_DIR, LIDAR, OUTPUT_DIR
-from ams_personal.sensors.lidar.metadata import SensorMetadataLoader
-from ams_personal.sensors.lidar.packet_io import (
+from constants import DATA_DIR, LIDAR, OUTPUT_DIR
+
+from .metadata import SensorMetadataLoader
+from .packet_io import (
     LidarPacketFactory,
     WrappedPacketReader,
 )
-from ams_personal.sensors.lidar.point_cloud import PlyPointCloudWriter
+from .point_cloud import PlyPointCloudWriter
 
 
 class LidarDecoder:

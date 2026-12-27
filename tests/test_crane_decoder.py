@@ -5,8 +5,8 @@ import tempfile
 import unittest
 from pathlib import Path
 
-from ams_personal.constants import CRANE
-from ams_personal.crane.decoder import CraneDecoder
+from constants import CRANE
+from crane.decoder import CraneDecoder
 
 
 class CraneDecoderTests(unittest.TestCase):

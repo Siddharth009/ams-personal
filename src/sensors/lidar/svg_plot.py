@@ -7,7 +7,7 @@ from pathlib import Path
 
 import numpy as np
 
-from ams_personal.constants import LIDAR
+from constants import LIDAR
 
 
 class SvgMapPlotter:

@@ -20,7 +20,7 @@ Open3D, inspect recordings, and build accumulated maps with KISS-ICP.
 ├── requirements.txt            Editable project install
 ├── scripts/sensors/
 │   └── decode_and_plot_all.sh  Batch KISS-ICP map launcher
-├── src/ams_personal/
+├── src/
 │   ├── constants.py            Shared paths, fixed values, and assumptions
 │   ├── crane/
 │   │   ├── decoder.py          Crane packet decoder and CSV writer
@@ -149,6 +149,6 @@ python -m unittest discover -v
 ```
 
 Shared paths, protocol values, visualization defaults, and assumptions belong
-in [`src/ams_personal/constants.py`](src/ams_personal/constants.py). Keep
+in [`src/constants.py`](src/constants.py). Keep
 workflow code in its domain module and follow [`AGENTS.md`](AGENTS.md) when
 adding or changing project code.

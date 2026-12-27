@@ -7,7 +7,7 @@ from pathlib import Path
 import numpy as np
 import open3d as o3d
 
-from ams_personal.sensors.lidar.point_cloud import (
+from sensors.lidar.point_cloud import (
     PointCloudViewer,
     PlyPointCloudWriter,
 )

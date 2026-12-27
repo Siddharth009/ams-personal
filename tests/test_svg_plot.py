@@ -6,7 +6,7 @@ from pathlib import Path
 
 import numpy as np
 
-from ams_personal.sensors.lidar.svg_plot import SvgMapPlotter
+from sensors.lidar.svg_plot import SvgMapPlotter
 
 
 class SvgMapPlotterTests(unittest.TestCase):

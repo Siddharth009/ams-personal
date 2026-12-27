@@ -27,7 +27,7 @@ for sensor_dir in "${sensor_dirs[@]}"; do
     sensor_id="$(basename "$sensor_dir")"
 
     echo "=== Building accumulated map for $sensor_id ==="
-    "$PYTHON_BIN" -m ams_personal.sensors.lidar.mapping \
+    "$PYTHON_BIN" -m sensors.lidar.mapping \
         --sensor "$sensor_id" "$@"
 
     echo "Plot saved: $ROOT_DIR/outputs/kiss_icp/$sensor_id/accumulated_map_visualization.png"
